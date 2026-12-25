@@ -1,0 +1,8 @@
+2026-12-23 14:38:40 ✖ [ERROR] Login form submission failed: locator.waitFor: Test ended.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+    at LoginPage.fill (F:\2026\FrameworkDevelopment\pages\BasePage.js:179:19)
+    at F:\2026\FrameworkDevelopment\pages\LoginPage.js:51:20
+    at LoginPage.login (F:\2026\FrameworkDevelopment\pages\LoginPage.js:50:7)
+    at F:\2026\FrameworkDevelopment\tests\LoginFun.spec.js:24:4
